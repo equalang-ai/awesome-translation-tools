@@ -152,7 +152,7 @@ Before translating an entire file, O.Translator allows users to inspect a partia
 <p align="center"><img src="assets/otranslator-page@2x.webp" alt="O.Translator official product homepage" width="640"><br><sub>O.Translator homepage and document upload section</sub></p>
 
 ### SimplifyAI
-[SimplifyAI's international site](https://simplifyai.com/en) supports Google sign-in. The [document translation page](https://simplifyai.com/en/translate) shows side-by-side examples for PDF, InDesign, and Illustrator files.
+[SimplifyAI](https://simplifyai.com/en) translates documents while preserving their original layout. Its [document translation page](https://simplifyai.com/en/translate) shows side-by-side examples for PDF, InDesign, and Illustrator files.
 
 Within the workbench, the system can extract high-frequency terms prior to translation for user review across Word, PPTX, InDesign, PDF, and EPUB files. The workbench also provides AI Editing for Word and InDesign (supporting native Word track changes), bilingual data export (Excel/XLIFF), structured Markdown/JSON extraction, and visual checks for text overflow and font layout, making it well-suited for prepress and design asset localization.
 
@@ -389,7 +389,7 @@ To maintain the practical utility and factual accuracy of this directory, entrie
 12. [Yandex Translate Help for Desktop & Mobile](https://yandex.com/support/translate-desktop/en/)
 13. [Immersive Translate Documentation](https://immersivetranslate.com/)
 14. [O.Translator Product Information & Formats](https://otranslator.com/en/product-info)
-15. [SimplifyAI international site](https://simplifyai.com/en)
+15. [SimplifyAI](https://simplifyai.com/en)
 16. [SimplifyAI document translation](https://simplifyai.com/en/translate)
 17. [Mate Translate Features](https://matetranslate.com/en)
 18. [Lingvanex Windows Translator](https://lingvanex.com/products/windows-translator/)
