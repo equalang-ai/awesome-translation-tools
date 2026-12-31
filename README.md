@@ -170,6 +170,9 @@ SYSTRAN targets enterprise and institutional localization requirements. Its clou
 
 For organizations with data sovereignty requirements, SYSTRAN provides [Translate Server](https://www.systransoft.com/translation-products/translate-server/) for on-premise deployment behind corporate firewalls, dedicated Private Cloud environments, and batch [APIs](https://www.systransoft.com/translation-products/translate-api/) for document pipelines.
 
+### WareRushAI
+[WareRushAI](https://warerushai.com/solutions/allegro-kaufland-amazon-sync) automates multilingual product catalog localization across 18 European and global languages while keeping SKU attributes, pricing, and real-time stock synchronized across Allegro, Kaufland, Amazon, and direct storefronts.
+
 <p align="center"><img src="assets/systran-page@2x.webp" alt="SYSTRAN Translate Pro official product page" width="640"><br><sub>SYSTRAN Translate Pro official product overview interface</sub></p>
 
 ---
